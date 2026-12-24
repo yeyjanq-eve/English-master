@@ -4,6 +4,74 @@ speech.lang = 'en-US';
 speech.rate = 1;
 window.speechSynthesis.speak(speech);
 }
+// كود المعلم الذكي للتفاعل الصوتي
+
+function speak(text, callback) {
+  const speech = new SpeechSynthesisUtterance(text);
+  speech.lang = 'ar';
+  speech.rate = 0.9; // سرعة مناسبة للأطفال
+
+  speech.onend = function() {
+    if (callback) callback();
+  };
+  window.speechSynthesis.speak(speech);
+}
+
+function listen(callback) {
+  const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SpeechRecognition) {
+    console.log("متصفحك لا يدعم الصوت");
+    return;
+  }
+
+  const recognition = new SpeechRecognition();
+  recognition.lang = 'ar';
+  recognition.start();
+
+  recognition.onresult = function(event) {
+    const transcript = event.results[0][0].transcript;
+    if (callback) callback(transcript);
+  };
+}
+
+function startOnboarding() {
+  speak(
+    "أهلاً بك يا بطل! أنا معلمك الذكي، وعشان نبدأ رحلتنا، محتاج أعرف شوية حاجات عنك.",
+    function() {
+      speak(
+        "أول حاجة، إيه هي لغتك الأساسية اللي بتحب نتكلم بيها؟",
+        function() {
+          listen(function(lang) {
+            console.log("اللغة المختارة: " + lang);
+
+            speak(
+              "جميل جداً! دلوقتي، ممكن تقولي اسمك إيه؟",
+              function() {
+                listen(function(name) {
+                  console.log("اسم الطفل: " + name);
+
+                  speak(
+                    `يا أهلاً بيك يا ${name}! وآخر حاجة، إيه هي مرحلتك العمرية؟ يعني كي جي وان، كي جي تو، أو ابتدائي؟",
+                    function() {
+                      listen(function(grade) {
+                        console.log("المرحلة: " + grade);
+                        speak(
+                          "ممتاز! كده سجلنا كل بياناتك، وجاهزين نبدأ رحلتنا التعليمية!"
+                        );
+                      });
+                    }
+                  );
+                });
+              }
+            );
+          });
+        }
+      );
+    }
+  );
+}
+window.addEventListener('DOMContentLoaded', startOnboarding);
+
 // هيكل بيانات المنهج (بداية من KG1)
 const curriculum = [
   {
