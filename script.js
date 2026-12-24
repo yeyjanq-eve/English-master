@@ -372,3 +372,179 @@ function startVoiceInput() {
 
   recognition.start();
 }
+
+const kg1Exams = [
+
+  {
+    id: "exam-kg1-u1",
+    unit: "Unit 1: It's Me",
+    title: "اختبار الوحدة الأولى",
+    questions: [
+      {
+        id: "q1",
+        type: "mcq",
+        question: "When you meet a friend, you say: ___",
+        options: ["Hello", "Goodbye", "Sleep"],
+        answer: "Hello"
+      },
+      {
+        id: "q2",
+        type: "matching",
+        question: "طابق الكلمة بالصورة:",
+        pairs: [
+          { word: "Apple", match: "تفاحة" },
+          { word: "Boy", match: "ولد" }
+        ]
+      }
+    ]
+  }
+];
+
+// أولاً: منهج الشرح لكي جي 2 (Curriculum)
+const curriculumKg2 = [
+  {  "stage": "كي جي 2",
+    "units": [
+      {
+        "id": "kg2-u1",
+        "title": "Hello School",
+        "topics": [
+          { "id": "kg2-u1-1", "word": "Teacher", "sound": "/ˈtiː.tʃər/", "meaning": "مُعلم" },
+          { "id": "kg2-u1-2", "word": "Classroom", "sound": "/ˈklɑːs.ruːm/", "meaning": "فصل" },
+          { "id": "kg2-u1-3", "word": "Pencil", "sound": "/ˈpɛn.səl/", "meaning": "قلم رصاص" },
+          { "id": "kg2-u1-4", "word": "Bag", "sound": "/bæɡ/", "meaning": "حقيبة" }
+        ]
+      },
+      {
+        "id": "kg2-u2",
+        "title": "My Family and Friends",
+        "topics": [
+          { "id": "kg2-u2-1", "word": "Father", "sound": "/ˈfɑː.ðər/", "meaning": "أب" },
+          { "id": "kg2-u2-2", "word": "Mother", "sound": "/ˈmʌð.ər/", "meaning": "أم" },
+          { "id": "kg2-u2-3", "word": "Friend", "sound": "/frɛnd/", "meaning": "صديق" }
+        ]
+      }
+    ]
+  }
+];
+
+// تمارين منهج— تمام، ده كود تمارين منهج كي جي 2 بالكامل في مصفوفة واحدة، جاهزة للنسخ والاستبدال:
+
+```javascript
+// تمارين منهج كي جي 2 الكاملة (Complete KG2 Exercises)
+const exercisesKg2 = [
+  {
+    id: "kg2-ex-1",
+    unitId: "kg2-u1",
+    question: "اختر—
+
+// ثالثاً: اختبارات منهج كي جي 2 الشاملة (Complete KG2 Exams)
+const examsKg2 = [
+  {
+    "id": "kg2-exam-1",
+    "title": "اختبار منهج كي جي 2 الشامل",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "When you enter the school, you see your ___",
+        "type": "mcq",
+        "options": ["Teacher", "Car", "Tree"],
+        "answer": "Teacher"
+      },
+      {
+        "id": "q2",
+        "question": "ما معنى كلمة (Bag) بالعربية؟",
+        "type": "mcq",
+        "options": ["كتاب", "حقيبة", "قلم"],
+        "answer": "حقيبة"
+      },
+      {
+        "id": "q3",
+        "question": "اختر الكلمة التي تبدأ بحرف T:",
+        "type": "mcq",
+        "options": ["Teacher", "Apple", "Book"],
+        "answer": "Teacher"
+      },
+      {
+        "id": "q4",
+        "question": "طابق الكلمات—
+
+// أولاً: شرح منهج الصف الأول الابتدائي (Grade 1 Curriculum)
+const curriculumGrade1 = [
+  {
+    "id": "g1-u1",
+    "unit": "Unit 1: Hello!",
+    "topics": [
+      {
+        "id": "g1-u1-t1",
+        "title": "Greetings & Introductions",
+        "explanation": "نتعلم إزاي نرحب بالناس ونعرف نفسنا باستخدام: Hello, I am... و Nice to meet you.",
+        "keyVocabulary": ["Hello", "Goodbye", "Teacher", "Friends"],
+        "grammarPoint": "استخدام ضمير المتكلم I مع فعل الكينونة am: (I am Youssef)."
+      },
+      {
+        "id": "g1-u1-t2",
+        "title": "School Supplies",
+        "explanation": "التعرف على أدوات المدرسة الأساسية وطلبها بأدب.",
+        "keyVocabulary": ["Bag", "Book", "Pen", "Pencil", "Eraser"],
+        "grammarPoint": "استخدام أداة النكرة للمفرد الذي يبدأ بحرف ساكن: (a bag, a book)."
+      }
+    ]
+  },
+  {
+    "id": "g1-u2",
+    "unit": "Unit 2: My Body",
+    "topics": [
+      {
+        "id": "g1-u2-t1",
+        "title": "Parts of the Body",
+        "explanation": "تسمية أجزاء الجسم المختلفة والتعبير عما نملكه.",
+        "keyVocabulary": ["Head", "Eye", "Ear", "Mouth", "Hand", "Foot"],
+        "grammarPoint": "استخدام فعل الملكية للمفرد والجمع: (This is my face / These are my hands)."
+      }
+    ]
+  }
+];
+
+// ثانياً: تمارين منهج الصف الأول الابتدائي (Grade 1 Exercises)
+const exercisesGrade1—
+
+Grade 1 English Test (exercisesGrade1)
+​ثانياً: تمارين منهج الصف الأول الابتدائي (Grade 1 Exercises)
+const exercisesGrade1 = [
+{
+id: "g1_ex1",
+title: "Letter Recognition & Phonics",
+question: "Choose the correct starting letter for the picture of an Apple:",
+options: ["A", "B", "C", "D"],
+answer: "A"
+},
+{
+id: "g1_ex2",
+title: "Vocabulary - Colors",
+question: "What color is the sky on a clear day?",
+options: ["Red", "Blue", "Green", "Yellow"],
+answer: "Blue"
+},
+{
+id: "g1_ex3",
+title: "Numbers & Counting",
+question: "How many fingers do you have on one hand?",
+options: ["3", "4", "5", "6"],
+answer: "5"
+},
+{
+id: "g1_ex4",
+title: "Simple Animals",
+question: "You have your dog, cat, cow, and duck...",
+options: ["Dog", "Cat", "Cow", "Duck"],
+answer: "Cat"
+},
+{
+id: "g1_ex5",
+title: "Family Members",
+question: "Who is your mother's husband?",
+options: ["Brother", "Father", "Uncle", "Grandfather"],
+answer: "Father"
+}
+];
+
