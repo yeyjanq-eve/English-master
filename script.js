@@ -359,3 +359,16 @@ function startLearning(topic) {
 }
 
 // تشغيل تجريبي startLearning(curriculum[0].topics[0]);
+
+function startVoiceInput() {
+  const recognition = new (window.SpeechRecognition || window.webkitSpeechRecognition)();
+  recognition.lang = 'ar'; // يمكنك تغييره إلى 'en'
+
+  recognition.onresult = (event) => {
+    const name = event.results[0][0].transcript;
+    localStorage.setItem('studentName', name);
+    startLearning();
+  };
+
+  recognition.start();
+}
