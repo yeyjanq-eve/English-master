@@ -383,6 +383,11 @@ const connectKG1Data = {
   ]
 };
 
+// تمارين مراجعة منهج الصف الأول الابتدائي (KG2 Review Test)
+const kg2ReviewTest = [
+  {
+    question: "Listen and choose: What letter makes—
+
 // دالة مساعدة لجلب تمارين وحدة محددة
 function getUnitExercises(unitId) {
   const unit = connectKG1Data.units.find(u =&gt; u.id === unitId);
@@ -536,6 +541,13 @@ const examsKg2 = [
         "id": "q4",
         "question": "طابق الكلمات—
 
+          const exercisesGrade1 = [
+  {
+    id: "g1-q1",
+    type: "mcq",
+    question: "Choose the correct spelling: The ___ is on the table.",
+    options: ["book", "bok", "buck"],—
+
 // أولاً: شرح منهج الصف الأول الابتدائي (Grade 1 Curriculum)
 const curriculumGrade1 = [
   {
@@ -616,3 +628,151 @@ answer: "Father"
 }
 ];
 
+// تمارين مراجعة منهج الصف الأول الابتدائي (Grade 1 Review Test for Grade 2)
+const grade1ForGrade2 = [
+  {
+    id: "g1-rev-1",
+    type: "mcq",
+    question: "Choose the correct spelling: The ___ is on the table.",
+    options: ["book", "bok", "buck"],
+    answer: "book"
+  },
+  {
+    id: "g1-rev-2",
+    type: "mcq",
+    question: "Complete the sentence: He ___ a blue car.",
+    options: ["have", "has", "having"],
+    answer: "has"
+  },
+  {
+    id: "g1-rev-3",
+    type: "mcq",
+    question: "What letter makes the /sh/ sound?",
+    options: ["s", "sh", "ch"],
+    answer: "sh"
+  },
+  {
+    id: "g1-rev-4",
+    type: "mcq",
+    question: "Choose the word with the long 'a' sound:",
+    options: ["cat", "cake", "cup"],
+    answer: "cake"
+  },
+  {
+    id: "g1-rev-5",
+    type: "mcq",
+    question: "Which word is opposite to 'big'?",
+    options: ["small", "tall", "red"],
+    answer: "small"
+  },
+  {
+    id: "g1-rev-6",
+    type: "mcq",
+    question: "Look at the letter. What comes after 'B'?",
+    options: ["A", "C", "D"],
+    answer: "C"
+  },
+  {
+    id: "g1-rev-7",
+    type: "mcq",
+    question: "Which one is a fruit?",
+    options: ["Cat", "Apple", "Car"],
+    answer: "Apple"
+  }
+];
+
+      // الهيكل الشامل لمنهج الصف الثاني (Grade 2 Curriculum)
+const curriculumGrade2 = [
+{
+id: "g2-unit-1",
+title: "Unit 1: Back to School",
+titleAR: "الوحدة الأولى: العودة إلى المدرسة",
+vocabulary: [
+{ en: "bag", ar: "حقيبة" },
+{ en: "pencil", ar: "قلم رصاص" },
+{ en: "book", ar: "كتاب" },
+{ en: "rubber", ar: "ممحاة" }
+],
+structures: [
+{ pattern: "What is this?", reply: "It is a..." },
+{ pattern: "Open your...", reply: "Student demonstrates action" }
+]
+},
+{
+id: "g2-unit-2",
+title: "Unit 2: My Family",
+titleAR: "الوحدة الثانية: عائلتي",
+vocabulary: [
+{ en: "father", ar: "أب" },
+{ en: "mother", ar: "أم" },
+{ en: "brother", ar: "أخ" },
+{ en: "sister", ar: "أخت" }
+],
+structures: [
+{ pattern: "Who is this?", reply: "This is my..." },
+{ pattern: "I love my...", reply: "Targeted sentence" }
+]
+},
+{
+id: "g2-unit-3",
+title: "Unit 3: Parts of the Body",
+titleAR: "الوحدة الثالثة: أجزاء الجسم",
+vocabulary: [
+{ en: "head", ar: "رأس" },
+{ en: "hand", ar: "يد" },
+{ en: "eye", ar: "عين" },
+{ en: "ear", ar: "أذن" }
+],
+structures: [
+{ pattern: "Touch your...", reply: "Student points to body part" },
+{ pattern: "I have two...", reply: "Plural recognition" }
+]
+},
+{
+id: "g2-unit-4",
+title: "Unit 4: Animals Around Us",
+titleAR: "الوحدة الرابعة: حيوانات حولنا",
+vocabulary: [
+{ en: "cat", ar: "قطة" },
+{ en: "dog", ar: "كلب" },
+{ en: "bird", ar: "عصفور" },
+{ en: "cow", ar: "بقرة" }
+],
+structures: [
+{ pattern: "What does the cow say?", reply: "It says Moo." },
+{ pattern: "It is a...", reply: "Identification" }
+]
+},
+{
+id: "g2-unit-5",
+title: "Unit 5: My Day",
+titleAR: "الوحدة الخامسة: يومي",
+vocabulary: [
+{ en: "morning", ar: "صباحاً" },
+{ en: "evening", ar: "مساءً" },
+{ en: "sleep", ar: "ينام" },
+{ en: "eat", ar: "يأكل" }
+],
+structures: [
+{ pattern: "I wake up in the...", reply: "Daily routine" },
+{ pattern: "What time is it?", reply: "Simple time telling" }
+]
+},
+{
+id: "g2-unit-6",
+title: "Unit 6: Seasons and Weather",
+titleAR: "الوحدة السادسة: الفصول والطقس",
+vocabulary: [
+{ en: "sun", ar: "شمس" },
+{ en: "rain", ar: "مطر" },
+{ en: "hot", ar: "حار" },
+{ en: "cold", ar: "بارد" }
+],
+structures: [
+{ pattern: "How is the weather?", reply: "It is sunny." },
+{ pattern: "I like...", reply: "Preference expression" }
+]
+}
+];  
+
+        
